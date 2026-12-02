@@ -136,6 +136,4 @@ Sri Manakula Vinayagar Engineering College
 GitHub: [@pujithag4](https://github.com/pujithag4)  
 LinkedIn: [Pujitha G](https://www.linkedin.com/in/pujitha-g-07373b3a8/)
 
-## License
 
-This project is intended for educational use. Add a license if you decide how you want others to reuse the code.
