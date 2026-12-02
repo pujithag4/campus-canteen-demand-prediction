@@ -1,5 +1,4 @@
 # Campus Canteen Demand Prediction
-
 A beginner-friendly machine learning project that estimates daily demand for canteen food items using sample historical order data.
 
 > **Academic/demo project:** The included dataset is synthetic sample data generated for learning. Predictions are not operational forecasts and should not be used for real inventory decisions without real, representative order records and further validation.
